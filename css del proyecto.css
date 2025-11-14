@@ -1,0 +1,147 @@
+body{
+    background-color: beige;
+    
+}
+header{
+            background-color: #905010;
+        height: 85px;
+        margin-bottom: 35px;
+        }
+
+header img{
+    border: 4px solid #905010;  /* Borde marrón sólido */
+    border-radius: 15px;        /* Esquinas redondeadas */
+    width: 110px;               /* Más pequeña */
+    max-width: 25%;             /* Responsable en pantallas pequeñas */
+    height: auto;               /* Mantiene proporción */
+    display: block;
+    float: right;               /* Sitúa la imagen a la derecha del contenido */
+    position: relative;
+    top: -160px;                /* baja un poco para no sobrepasar la línea */
+    z-index: 2;                 /* Asegura que quede encima si hay solapamiento */
+    margin: 0 20px 20px 20px;   /* margen alrededor */
+}
+
+h1{
+    color: red;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font:bold;
+
+}
+
+#mensaje{
+
+color: crimson;
+
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f0ec;
+  color: #3b1f0b;
+  margin: 20px;
+}
+
+/* Estilo de los encabezados */
+h2 {
+  color: #8b0000;
+  border-bottom: 2px solid #a52a2a;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* Estilo de la tabla */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff0f0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilo de las celdas */
+th, td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #a52a2a;
+}
+
+/* Fondo de encabezados */
+th {
+  background-color: #8b0000;
+  color: white;
+}
+
+/* Alternar colores en filas */
+tr:nth-child(even) {
+  background-color: #f9e6e6;
+}
+
+/* Efecto al pasar el mouse */
+tr:hover {
+  background-color: #f2b8b8;
+  transition: 0.3s;
+}
+
+/* Imágenes */
+td img {
+  border-radius: 5px;
+  border: 1px solid #a52a2a;
+}
+
+form {
+  background-color: #fff0f0; /* fondo claro rosado */
+  padding: 20px;
+  border: 2px solid #a52a2a; /* borde marrón */
+  border-radius: 10px;
+  width: 400px; /* ancho fijo opcional */
+  margin: 20px auto; /* centrado horizontal */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Estilo de etiquetas */
+form label {
+  display: block;
+  margin-bottom: 5px;
+  color: #8b0000; /* rojo oscuro */
+  font-weight: bold;
+}
+
+/* Estilo de los inputs y textarea */
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #a52a2a; /* borde marrón */
+  border-radius: 5px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse sobre los campos */
+form input[type="text"]:hover,
+form input[type="email"]:hover,
+form textarea:hover {
+  border-color: #8b0000; /* rojo oscuro */
+  background-color: #fdecec; /* fondo suave al pasar mouse */
+}
+
+/* Estilo del botón */
+form button {
+  background-color: #8b0000; /* rojo oscuro */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* Efecto hover del botón */
+form button:hover {
+  background-color: #a52a2a; /* marrón */
+  transform: scale(1.05); /* pequeño efecto de aumento */
+}
